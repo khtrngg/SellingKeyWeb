@@ -1,0 +1,54 @@
+﻿@model SellingKeysWeb.Models.Product
+
+@{
+    ViewData["Title"] = "Thêm sản phẩm mới";
+}
+
+<h2 class="mb-4">@ViewData["Title"]</h2>
+
+<form asp-action="@ViewContext.RouteData.Values["action"]" method="post" enctype="multipart/form-data">
+    <div class="mb-3">
+        <label class="form-label">Tên sản phẩm</label>
+        <input asp-for="Name" class="form-control" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Giá</label>
+        <input asp-for="Price" class="form-control" />
+        <span asp-validation-for="Price" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Mô tả</label>
+        <textarea asp-for="Description" class="form-control"></textarea>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Danh mục</label>
+        <select asp-for="CategoryId" class="form-control"
+                asp-items="@(new SelectList(ViewBag.Categories, "Id", "Name"))">
+            <option value="">-- Chọn danh mục --</option>
+        </select>
+        <span asp-validation-for="CategoryId" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Ảnh sản phẩm</label>
+        <input asp-for="ImageUpload" type="file" class="form-control" accept="image/*" />
+        <span asp-validation-for="ImageUpload" class="text-danger"></span>
+    </div>
+
+    <div class="mb-4">
+        <label class="form-label">Mã kích hoạt (mỗi dòng 1 mã)</label>
+        <textarea name="KeyCodes" class="form-control" rows="4" placeholder="VD: ABC123&#10;XYZ789"></textarea>
+        <div class="form-text">Nhập mỗi mã key trên 1 dòng. Những mã này sẽ được gán vào sản phẩm sau khi lưu.</div>
+    </div>
+
+    <button type="submit" class="btn btn-primary">💾 Lưu sản phẩm</button>
+    <a href="/Admin/Dashboard" class="btn btn-secondary ms-2">⬅ Quay lại</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

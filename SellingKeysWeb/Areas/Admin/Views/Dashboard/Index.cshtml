@@ -1,0 +1,190 @@
+﻿@model IEnumerable<SellingKeysWeb.Models.Product>
+@{
+    ViewData["Title"] = "Bảng Điều Khiển Quản Trị";
+}
+
+<h2 class="text-center mb-4">Bảng Điều Khiển Quản Trị</h2>
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success text-center animate__animated animate__fadeInDown"
+         style="z-index:9999; position:fixed; top:10px; left:50%; transform:translateX(-50%)">
+        @TempData["Success"]
+    </div>
+}
+
+<!-- Thống kê -->
+<div class="mb-4">
+    <div class="card mb-2">
+        <div class="card-body d-flex justify-content-between align-items-center">
+            <span><strong>Người mới mua key</strong></span>
+            <button class="btn btn-outline-primary btn-sm" onclick="toggleBuyers()">Xem chi tiết</button>
+        </div>
+        <div id="buyersTable" class="mt-3 px-3" style="display: none;">
+            <table class="table table-sm table-bordered">
+                <thead>
+                    <tr>
+                        <th>Email</th>
+                        <th>Ngày mua gần nhất</th>
+                        <th>Số lượng đã mua</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var buyer in ViewBag.Buyers as List<(string Email, DateTime Date, int Total)>)
+                    {
+                        <tr>
+                            <td>@buyer.Email</td>
+                            <td>@buyer.Date.ToString("dd/MM/yyyy HH:mm")</td>
+                            <td>@buyer.Total</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="card mb-2">
+        <div class="card-body d-flex justify-content-between align-items-center">
+            <span>Thống kê đơn hàng</span>
+            <button class="btn btn-outline-success btn-sm" onclick="toggleOrders()">Xem thêm</button>
+        </div>
+        <div id="ordersTable" class="mt-3 px-3" style="display: none;">
+            <table class="table table-bordered table-striped">
+                <thead>
+                    <tr>
+                        <th>Ngày</th>
+                        <th>Số đơn hàng</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in ViewBag.OrdersPerDay as List<(DateTime Date, int Count)>)
+                    {
+                        <tr>
+                            <td>@item.Date.ToString("dd/MM/yyyy")</td>
+                            <td>@item.Count</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- Quản lý sản phẩm -->
+<div class="card mb-4">
+    <div class="card-header fw-bold">Quản lý sản phẩm</div>
+    <div class="card-body">
+        <a class="btn btn-success mb-3" href="/Admin/Product/Create">+ Thêm sản phẩm</a>
+
+        <table class="table table-bordered align-middle">
+            <thead class="table-light">
+                <tr>
+                    <th>Tên</th>
+                    <th>Giá</th>
+                    <th>Hình ảnh</th>
+                    <th>Mã kích hoạt</th>
+                    <th class="text-center">Hành động</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@item.Name</td>
+                        <td>@item.Price.ToString("N0") đ</td>
+                        <td>
+                            @if (!string.IsNullOrEmpty(item.ImageUrl))
+                            {
+                                <img src="@item.ImageUrl" style="height:60px;" class="border rounded" />
+                            }
+                            else
+                            {
+                                <span class="text-muted">Không có</span>
+                            }
+                        </td>
+                        <td>
+                            @{
+                                var visibleKeys = item.ProductKeys?.Where(k => !k.IsDeleted).ToList();
+                            }
+
+                            @if (visibleKeys != null && visibleKeys.Any())
+                            {
+                                <ul class="list-unstyled mb-0">
+                                    @foreach (var key in visibleKeys)
+                                    {
+                                        <li>
+                                            <span class="fw-semibold">@key.KeyCode</span>
+                                            @if (key.IsUsed)
+                                            {
+                                                <span class="text-danger">(Đã dùng)</span>
+                                            }
+                                            else
+                                            {
+                                                <span class="text-success">(Chưa dùng)</span>
+                                            }
+                                        </li>
+                                    }
+                                </ul>
+                            }
+                            else
+                            {
+                                <span class="text-danger">Không có mã key nào tồn tại.</span>
+                            }
+                        </td>
+                        <td class="text-center">
+                            <a href="/Admin/Product/Edit/@item.Id" class="btn btn-warning btn-sm me-1">Sửa</a>
+                            <form method="post" action="/Admin/Product/Delete/@item.Id" style="display:inline;" onsubmit="return confirm('Xoá sản phẩm này?');">
+                                <button class="btn btn-danger btn-sm">Xoá</button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Quản lý danh mục -->
+<div class="card">
+    <div class="card-header fw-bold">Quản lý danh mục sản phẩm</div>
+    <div class="card-body">
+        <a class="btn btn-primary mb-3" href="/Admin/Category/Create">+ Thêm danh mục</a>
+
+        <table class="table table-bordered">
+            <thead class="table-light">
+                <tr>
+                    <th>Mã danh mục</th>
+                    <th>Tên danh mục</th>
+                    <th>Hành động</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var cat in ViewBag.Categories as List<SellingKeysWeb.Models.Category>)
+                {
+                    <tr>
+                        <td>@cat.Id</td>
+                        <td>@cat.Name</td>
+                        <td>
+                            <a href="#" class="btn btn-outline-secondary btn-sm me-1">Sửa</a>
+                            <a href="#" class="btn btn-outline-danger btn-sm">Xoá</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        function toggleBuyers() {
+            const box = document.getElementById("buyersTable");
+            box.style.display = box.style.display === "none" ? "block" : "none";
+        }
+
+        function toggleOrders() {
+            const box = document.getElementById("ordersTable");
+            box.style.display = box.style.display === "none" ? "block" : "none";
+        }
+    </script>
+}

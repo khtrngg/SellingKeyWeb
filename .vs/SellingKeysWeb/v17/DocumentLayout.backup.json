@@ -1,0 +1,821 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\areas\\admin\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\areas\\admin\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\migrations\\20250619152224_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\migrations\\20250619152224_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\models\\orderkey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\models\\orderkey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\models\\productkey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\models\\productkey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619125201_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619122321_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\views\\cart\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\views\\cart\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619094826_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619093512_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\sellingkeysweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\sellingkeysweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619062854_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619060625_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\areas\\admin\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\areas\\admin\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250617095510_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\areas\\admin\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\areas\\admin\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\areas\\admin\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\areas\\admin\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\areas\\admin\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\areas\\admin\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\areas\\identity\\pages\\account\\manage\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\areas\\identity\\pages\\account\\manage\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250617065439_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|c:\\users\\truong\\downloads\\sellingkeysweb\\sellingkeysweb\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40B00886-B5BE-49FD-B0FB-215D237E3B55}|SellingKeysWeb\\SellingKeysWeb.csproj|solutionrelative:sellingkeysweb\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 903,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "SellingKeysWeb\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAIsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-17T07:48:03.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "SellingKeysWeb\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-06-17T06:59:46.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\appsettings.json",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\appsettings.json",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\appsettings.json",
+              "RelativeToolTip": "SellingKeysWeb\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-17T06:39:20.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Data\\DbInitializer.cs",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "SellingKeysWeb\\Data\\DbInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T07:18:32.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "SellingKeysWeb\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAAAHsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-17T08:54:19.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Program.cs",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Program.cs",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Program.cs",
+              "RelativeToolTip": "SellingKeysWeb\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T06:40:00.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "SellingKeysWeb\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-17T09:16:10.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Views\\Product\\Details.cshtml",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Views\\Product\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Views\\Product\\Details.cshtml",
+              "RelativeToolTip": "SellingKeysWeb\\Views\\Product\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-17T07:48:37.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Controllers\\CartController.cs",
+              "RelativeToolTip": "SellingKeysWeb\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAAEcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T07:52:54.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "SellingKeysWeb\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-17T08:53:58.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "SellingKeysWeb\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAUwHgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T08:04:08.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "SellingKeysWeb\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T07:05:29.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "SellingKeysWeb\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T08:59:52.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20250619152224_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619152224_Initial.cs",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Migrations\\20250619152224_Initial.cs",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619152224_Initial.cs",
+              "RelativeToolTip": "SellingKeysWeb\\Migrations\\20250619152224_Initial.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAgwAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T15:22:24.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "SellingKeysWeb\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAUwD4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T07:42:53.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Models\\Product.cs",
+              "RelativeToolTip": "SellingKeysWeb\\Models\\Product.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA8wB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T06:35:07.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "SellingKeysWeb\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-06-22T08:11:12.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "SellingKeysWeb\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAKkAAAAAAAAAAAAUwLkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-17T08:41:12.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "SellingKeysWeb\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T08:06:58.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "SellingKeysWeb\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAADwvxgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T06:38:29.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProductKey.cs",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Models\\ProductKey.cs",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Models\\ProductKey.cs",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Models\\ProductKey.cs",
+              "RelativeToolTip": "SellingKeysWeb\\Models\\ProductKey.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T06:45:52.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "OrderKey.cs",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Models\\OrderKey.cs",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Models\\OrderKey.cs",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Models\\OrderKey.cs",
+              "RelativeToolTip": "SellingKeysWeb\\Models\\OrderKey.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T09:30:05.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "SellingKeysWeb\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAUwDkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T08:39:26.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Models\\Order.cs",
+              "RelativeToolTip": "SellingKeysWeb\\Models\\Order.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T06:46:12.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Models\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Models\\OrderDetail.cs",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Models\\OrderDetail.cs",
+              "RelativeToolTip": "SellingKeysWeb\\Models\\OrderDetail.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA4wBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T06:46:48.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20250619122321_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619122321_Initial.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619122321_Initial.cs",
+              "ToolTip": "C:\\Users\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619122321_Initial.cs",
+              "RelativeToolTip": "..\\..\\..\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619122321_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T12:23:21.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20250619125201_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619125201_Initial.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619125201_Initial.cs",
+              "ToolTip": "C:\\Users\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619125201_Initial.cs",
+              "RelativeToolTip": "..\\..\\..\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619125201_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T12:52:01.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20250619093512_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619093512_Initial.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619093512_Initial.cs",
+              "ToolTip": "C:\\Users\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619093512_Initial.cs",
+              "RelativeToolTip": "..\\..\\..\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619093512_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T09:35:12.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Success.cshtml",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Views\\Cart\\Success.cshtml",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Views\\Cart\\Success.cshtml",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Views\\Cart\\Success.cshtml",
+              "RelativeToolTip": "SellingKeysWeb\\Views\\Cart\\Success.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-17T07:55:33.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "SellingKeysWeb\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAIwCIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-17T07:54:25.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20250619094826_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619094826_Initial.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619094826_Initial.cs",
+              "ToolTip": "C:\\Users\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619094826_Initial.cs",
+              "RelativeToolTip": "..\\..\\..\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619094826_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T09:48:26.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "SellingKeysWeb\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T07:46:31.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "SellingKeysWeb.csproj",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\SellingKeysWeb.csproj",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\SellingKeysWeb.csproj",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\SellingKeysWeb.csproj",
+              "RelativeToolTip": "SellingKeysWeb\\SellingKeysWeb.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-17T06:38:04.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "SellingKeysWeb\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T07:14:19.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Models\\Category.cs",
+              "RelativeToolTip": "SellingKeysWeb\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T06:45:18.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "SellingKeysWeb\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T09:33:29.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "20250619062854_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619062854_Initial.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619062854_Initial.cs",
+              "ToolTip": "C:\\Users\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619062854_Initial.cs",
+              "RelativeToolTip": "..\\..\\..\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619062854_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T06:28:54.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "20250619060625_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619060625_Initial.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619060625_Initial.cs",
+              "ToolTip": "C:\\Users\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619060625_Initial.cs",
+              "RelativeToolTip": "..\\..\\..\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250619060625_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T06:06:25.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SellingKeysWeb\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAEYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-17T09:12:55.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "RelativeToolTip": "SellingKeysWeb\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAQwAwAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-17T09:44:30.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "20250617095510_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250617095510_Initial.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250617095510_Initial.cs",
+              "ToolTip": "C:\\Users\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250617095510_Initial.cs",
+              "RelativeToolTip": "..\\..\\..\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250617095510_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T09:55:10.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Admin\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Areas\\Admin\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Admin\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "SellingKeysWeb\\Areas\\Admin\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-17T09:18:09.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Admin\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Areas\\Admin\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Admin\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "SellingKeysWeb\\Areas\\Admin\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-17T09:18:13.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Admin\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Areas\\Admin\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Admin\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "SellingKeysWeb\\Areas\\Admin\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-17T09:18:14.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "SellingKeysWeb\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-17T09:05:51.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "SellingKeysWeb\\Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-06-17T08:41:55.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
+              "RelativeToolTip": "SellingKeysWeb\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-17T08:41:47.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "20250617065439_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250617065439_Initial.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250617065439_Initial.cs",
+              "ToolTip": "C:\\Users\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250617065439_Initial.cs",
+              "RelativeToolTip": "..\\..\\..\\NhatAnh\\Desktop\\final project-Web\\SellingKeysWeb\\SellingKeysWeb\\Migrations\\20250617065439_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T06:54:39.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "SellingKeysWeb\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-17T07:30:59.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Models\\User.cs",
+              "RelativeDocumentMoniker": "SellingKeysWeb\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Truong\\Downloads\\SellingKeysWeb\\SellingKeysWeb\\Models\\User.cs",
+              "RelativeToolTip": "SellingKeysWeb\\Models\\User.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAUwBMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T06:44:55.763Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

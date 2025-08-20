@@ -1,0 +1,137 @@
+﻿@model SellingKeysWeb.Models.Product
+@{
+    ViewData["Title"] = "Thêm / Sửa sản phẩm";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">@TempData["Success"]</div>
+}
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">@TempData["Error"]</div>
+}
+
+<form asp-action="@ViewContext.RouteData.Values["action"]" method="post" enctype="multipart/form-data">
+    <input type="hidden" asp-for="Id" />
+
+    <div class="mb-3">
+        <label class="form-label">Tên sản phẩm</label>
+        <input asp-for="Name" class="form-control" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Giá</label>
+        <input asp-for="Price" class="form-control" />
+        <span asp-validation-for="Price" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Mô tả</label>
+        <textarea asp-for="Description" class="form-control"></textarea>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Danh mục</label>
+        <select asp-for="CategoryId" class="form-control"
+                asp-items="@(new SelectList(ViewBag.Categories, "Id", "Name"))"></select>
+        <span asp-validation-for="CategoryId" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Ảnh sản phẩm</label>
+        <input asp-for="ImageUpload" type="file" class="form-control" accept="image/*" />
+        <span asp-validation-for="ImageUpload" class="text-danger"></span>
+        @if (!string.IsNullOrEmpty(Model.ImageUrl))
+        {
+            <div class="mt-2">
+                <img src="@Model.ImageUrl" style="max-height: 120px;" class="img-thumbnail" />
+            </div>
+        }
+    </div>
+
+    <div class="mb-4">
+        <label class="form-label">Thêm mã key (mỗi dòng 1 mã mới):</label>
+        <textarea name="KeyCodes" class="form-control" rows="3" placeholder="ABC123&#10;XYZ456">@ViewBag.KeyCodes</textarea>
+        <div class="form-text">Các mã mới sẽ được thêm vào. Mã cũ sẽ giữ nguyên.</div>
+    </div>
+
+    @{
+        var visibleKeys = Model.ProductKeys?.Where(k => !k.IsDeleted).ToList();
+    }
+
+    @if (visibleKeys != null && visibleKeys.Any())
+    {
+        <label class="form-label fw-bold">Danh sách mã key hiện có:</label>
+        <div class="list-group mb-3" id="key-list">
+            @foreach (var key in visibleKeys)
+            {
+                <div class="list-group-item d-flex justify-content-between align-items-center" id="key-@key.Id">
+                    <span>@key.KeyCode</span>
+                    <div>
+                        <span class="badge @(key.IsUsed ? "bg-danger" : "bg-success") me-2">
+                            @(key.IsUsed ? "Đã dùng" : "Chưa dùng")
+                        </span>
+                        @if (!key.IsUsed)
+                        {
+                            <button class="btn btn-sm btn-outline-danger btn-delete-key"
+                                    data-key-id="@key.Id"
+                                    data-product-id="@Model.Id"
+                                    type="button">
+                                Xóa
+                            </button>
+                        }
+                    </div>
+                </div>
+            }
+        </div>
+    }
+    else
+    {
+        <div class="alert alert-warning">
+            Không có mã key nào tồn tại cho sản phẩm này!
+        </div>
+    }
+
+    <button type="submit" class="btn btn-primary">💾 Lưu</button>
+    <a href="/Admin/Dashboard" class="btn btn-secondary">⬅ Quay lại</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const deleteButtons = document.querySelectorAll('.btn-delete-key');
+
+            deleteButtons.forEach(button => {
+                button.addEventListener('click', function () {
+                    const keyId = this.getAttribute('data-key-id');
+                    const productId = this.getAttribute('data-product-id');
+
+                    if (!confirm('Xác nhận xóa mã key này?')) return;
+
+                    fetch(`/Admin/Product/DeleteKey`, {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                            'RequestVerificationToken': document.querySelector('input[name="__RequestVerificationToken"]').value
+                        },
+                        body: JSON.stringify({ keyId: keyId, productId: productId })
+                    })
+                        .then(response => response.json())
+                        .then(data => {
+                            if (data.success) {
+                                document.getElementById(`key-${keyId}`).remove();
+                            } else {
+                                alert(data.message);
+                            }
+                        });
+                });
+            });
+        });
+    </script>
+}

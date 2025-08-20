@@ -1,0 +1,101 @@
+﻿@model SellingKeysWeb.Models.Product
+
+@{
+    ViewData["Title"] = "Chi tiết sản phẩm";
+    var keyCount = Model.ProductKeys?.Count(k => !k.IsUsed && !k.IsDeleted) ?? 0;
+}
+
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-md-10">
+            <div class="card shadow-sm border-0">
+                <div class="row g-0">
+                    <div class="col-md-5">
+                        <img src="@Model.ImageUrl" class="img-fluid w-100 h-100 rounded-start" style="object-fit:cover;" alt="@Model.Name">
+                    </div>
+                    <div class="col-md-7 p-4">
+                        <h3 class="fw-bold mb-3">@Model.Name</h3>
+                        <h4 class="text-success mb-3">@Model.Price.ToString("N0") đ</h4>
+                        <p>@Model.Description</p>
+                        <p><strong>Danh mục:</strong> @Model.Category?.Name</p>
+
+                        <!-- ✅ Hiển thị số lượng key còn lại -->
+                        <p class="text-muted mb-2">
+                            🔑 Key còn lại:
+                            <span id="keyCountText" class="fw-bold text-primary">@keyCount</span>
+                        </p>
+
+                        <!-- ✅ Nút thêm vào giỏ hàng -->
+                        <form id="addToCartForm" method="post" action="/Cart/AddToCart/@Model.Id">
+                            <button type="submit" class="btn btn-success btn-lg">🛒 Thêm vào giỏ hàng</button>
+                        </form>
+
+                        <!-- ✅ Popup alert -->
+                        <div id="alertBox" class="alert d-none mt-3"></div>
+
+                        @if (TempData["Success"] != null)
+                        {
+                            <div class="alert alert-success mt-3">@TempData["Success"]</div>
+                        }
+                        else if (TempData["Error"] != null)
+                        {
+                            <div class="alert alert-danger mt-3">@TempData["Error"]</div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        document.getElementById("addToCartForm").addEventListener("submit", async function (e) {
+            e.preventDefault();
+
+            const productId = "@Model.Id";
+            const form = this;
+            const alertBox = document.getElementById("alertBox");
+
+            try {
+                // ✅ Kiểm tra key tồn kho
+                const check = await fetch(`/Cart/CheckKeyAvailability?productId=${productId}`);
+                const result = await check.json();
+
+                if (!result.available) {
+                    showAlert(`❌ ${result.message}`, "danger");
+                    return;
+                }
+
+                // ✅ Gửi request thêm vào giỏ qua AJAX
+                const response = await fetch(form.action, {
+                    method: "POST",
+                    headers: { "X-Requested-With": "XMLHttpRequest" }
+                });
+                const data = await response.json();
+
+                if (!data.success) {
+                    showAlert(`❌ ${data.message}`, "danger");
+                    return;
+                }
+
+                showAlert(`✅ ${data.message}`, "success");
+
+                // ✅ Cập nhật lại số key còn
+                const res2 = await fetch(`/Product/GetKeyCount/${productId}`);
+                const data2 = await res2.json();
+                document.getElementById("keyCountText").innerText = data2.count;
+
+            } catch (err) {
+                console.error(err);
+                showAlert("❌ Lỗi khi thêm vào giỏ hàng!", "danger");
+            }
+
+            function showAlert(message, type) {
+                alertBox.className = `alert alert-${type} show`;
+                alertBox.innerText = message;
+                setTimeout(() => alertBox.className = "alert d-none", 2500);
+            }
+        });
+    </script>
+}

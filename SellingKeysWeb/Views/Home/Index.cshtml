@@ -1,0 +1,108 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SellingKeysWeb - Mở Khóa Thế Giới Game Của Bạn</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        /* Sử dụng font Inter cho toàn bộ trang */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0c111c; /* Màu nền xanh đen đậm hơn */
+        }
+        /* Hiệu ứng gradient mờ dần cho ảnh nền */
+        .hero-gradient {
+            background: linear-gradient(to top, rgba(12, 17, 28, 1) 5%, rgba(12, 17, 28, 0.7) 50%, rgba(12, 17, 28, 1) 95%);
+        }
+        /* Hiệu ứng bóng cho card */
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0, 200, 255, 0.15);
+        }
+
+        .product-card img {
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .product-card:hover img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="text-white">
+
+    <!-- HERO SECTION -->
+    <div class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <!-- Background Image -->
+        <img src="https://i.postimg.cc/T1Zw3dF3/Game-Science-Black-Myth-Wukong-elleman.png"
+             onerror="this.onerror=null;this.src='https://placehold.co/1920x1080/0c111c/FFFFFF?text=Gaming+Background';"
+             alt="Gaming Background"
+             class="absolute inset-0 w-full h-full object-cover z-0">
+        <!-- Overlay Gradient -->
+        <div class="absolute inset-0 hero-gradient z-10"></div>
+
+        <!-- Content -->
+        <div class="relative z-20 text-center px-4">
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight mb-4">
+                <span class="block">Chinh Phục</span>
+                <span class="block text-cyan-400">Mọi Đấu Trường</span>
+            </h1>
+            <p class="mt-4 max-w-2xl mx-auto text-lg md:text-xl text-gray-300">
+                Sở hữu key game và phần mềm bản quyền với giá tốt nhất.
+                <br class="hidden sm:block">
+                Nhanh chóng, an toàn và giao hàng tức thì.
+            </p>
+            <div class="mt-8 flex justify-center">
+                <a href="/Product" class="inline-block bg-cyan-500 text-white font-bold text-lg px-8 py-4 rounded-lg shadow-lg hover:bg-cyan-600 transition-all transform hover:scale-105 duration-300 ease-in-out">
+                    Khám Phá Cửa Hàng
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- FEATURES SECTION -->
+    <div class="py-16 sm:py-24 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">Tại Sao Chọn SellingKeysWeb?</h2>
+            </div>
+            <div class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-gray-800 p-8 rounded-xl card-hover transition-all duration-300">
+                    <div class="flex items-center justify-center h-12 w-12 rounded-md bg-cyan-500 text-white mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-7 h-7"><path stroke-linecap="round" stroke-linejoin="round" d="M15.59 14.37a6 6 0 01-5.84 7.38v-4.82m5.84-2.56a6 6 0 016.38 8.48l-4.82-5.84M11.13 11.13l-5.84 4.82a6 6 0 01-7.38-5.84m13.22-6.38a6 6 0 018.48 6.38l-5.84-4.82M4.5 19.5l15-15" /></svg>
+                    </div>
+                    <h3 class="text-xl font-bold">Giao Hàng Tức Thì</h3>
+                    <p class="mt-2 text-gray-400">Nhận key ngay lập tức sau khi thanh toán thành công. Không cần chờ đợi, vào game ngay!</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="bg-gray-800 p-8 rounded-xl card-hover transition-all duration-300">
+                    <div class="flex items-center justify-center h-12 w-12 rounded-md bg-cyan-500 text-white mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-7 h-7"><path stroke-linecap="round" stroke-linejoin="round" d="M9.568 3H5.25A2.25 2.25 0 003 5.25v4.318c0 .597.237 1.17.659 1.591l9.581 9.581c.699.699 1.78.872 2.607.33a18.095 18.095 0 005.223-5.223c.542-.827.369-1.908-.33-2.607L11.16 3.66A2.25 2.25 0 009.568 3z" /><path stroke-linecap="round" stroke-linejoin="round" d="M6 6h.008v.008H6V6z" /></svg>
+                    </div>
+                    <h3 class="text-xl font-bold">Giá Cả Cạnh Tranh</h3>
+                    <p class="mt-2 text-gray-400">Luôn mang đến những ưu đãi tốt nhất, giúp bạn tiết kiệm chi phí cho đam mê của mình.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="bg-gray-800 p-8 rounded-xl card-hover transition-all duration-300">
+                    <div class="flex items-center justify-center h-12 w-12 rounded-md bg-cyan-500 text-white mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-7 h-7"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.286zm0 13.036h.008v.008H12v-.008z" /></svg>
+                    </div>
+                    <h3 class="text-xl font-bold">An Toàn & Bảo Mật</h3>
+                    <p class="mt-2 text-gray-400">Giao dịch được mã hóa và bảo vệ. Thông tin của bạn luôn được giữ an toàn tuyệt đối.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
